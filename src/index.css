@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@plugin "flowbite/plugin";
+@source "../node_modules/flowbite";
+
+.active{
+    background-color: #18aa8d;
+}
+
+
+
+
+.test::before{
+    content: "";
+    width: 8%;
+    height: 5px;
+    background-color: white;
+    position: absolute;
+    bottom: 4%;
+    left: 52%;
+    top: 88%;
+}
+.test::after{
+    content: "";
+    width: 8%;
+    height: 5px;
+    background-color: white;
+    position: absolute;
+    top: 88%;
+    right: 52%;
+}
+
+.test2::before{
+    content: "";
+    width: 8%;
+    height: 5px;
+    background-color: white;
+    position: absolute;
+    bottom: 4%;
+    left: 52%;
+    top: 43%;
+}
+.test2::after{
+    content: "";
+    width: 8%;
+    height: 5px;
+    background-color: white;
+    position: absolute;
+    top: 43%;
+    right: 52%;
+}
+
+.row{
+    @apply flex flex-wrap
+}
